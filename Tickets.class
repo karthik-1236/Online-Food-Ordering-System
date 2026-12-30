@@ -1,0 +1,143 @@
+Êşº¾   4ª
+ ¨ â  ã
+  â	 ä å
+ æ ç  è
+  â	  é
+  ê	  ë	  ì í	  î
+  ï
+ æ ğ
+  ñ
+  ò	  ó	  ô õ	  ö	  ÷	  ø ù ú
+  û ü ı ş ÿ 	  	
+
+
+
+ æ	 
+ ¤	       è
+ 	 
+ ¤ 
+!"
+ #
+ $
+ %
+ &'( )	 *+
+ æ,-./
+ 0
+ 12345678
+ 9
+ :;<=>?@	 ABCD
+ EFGHIJK
+ LMNOPQ
+ RST	 U	 VWXYZ[\]^_`
+abcdefghijk	 lmnopqrstuv	 wx	 yz	 {|	 }~	 €	 	 ‚ƒ	 „	 … †	 ä‡
+ ¤ˆ‰ Š reset Ljava/lang/String; bold blink red green yellow blue purple cyan white  whitebg cyanbg back yellowbg redbri 
+ConstantValue‹ bgreen  byellow bblue  bpurple bcyan change thick a1 I sc Ljava/util/Scanner; amount dis det <init> ()V Code LineNumberTable main ([Ljava/lang/String;)V  billing 
+StackMapTable  TicketSelection bookMore Train_Ticket_Booking 
+Reservation Tatkal 
+ClassToTravel 
+MovieNames Movie_Ticket_Booking Bus_Ticket_Booking bus acbus Œ nonac <clinit> 
+SourceFile 
+Rohit.java É Ê  Tickets  ‘ Ê java/lang/StringBuilder ° ª’“ ¬ ª ´ ª Q     	 	 	 	 	 	 	   |   WELCOME  TO TRAVEL ANY WHERE  |      	 	 	 	 	 	         © ª”•‘– Ò Ê Ï Ê Æ Ã ­ ª P       	 	 	 	 	 	 	   |   THANK YOU VISIT AGAIN  |      	 	 	 	 	 	  	          Ç Ã— Ã ³ ª 7								----------------------------------------------- *								| Amount                        = ’˜ 	        | +								| Discount Prize                = - 	/-      | +								| Discount Prize(on gaming)     = - *								| GST Amount                    =  
+/-       | ² ª &								Total Amount                =  /- ,								------------------------------------ 								| Amount             =   								| Discount Prize     = - 								| GST Amount         =  								Total Amount     =  								| GST Amount        =  
+/-        | -								|                                  |  								 Total Amount       =  #									Select Your Payment Method U[1;91m						             1. PhonePe          2.Google pay          3.Paytm           									Enter Choise: ™– Ä Åš› ¯ ª 									Enter PIN Number:  œ java/lang/InterruptedException ® ª 									Transaction Successful P     	 	 	 	 	 	 	     |   THANK YOU VISIT AGAIN  |      	 	 	 	 	 	 	           1							  Select 1 for Online Train Ticket Booking 8[1;91m							  Select 2 for Online Movie Ticket Booking /							  Select 3 for Online Bus Ticket Booking 							  Select any key to exitŸ•  ¡¢ Ô Ê Ó Ê Ù Ê Ú Ê S							  Do You want to Book More.....> Select 1 
+							  Or else.....> Select 2:   %135s%n java/lang/Object ± ª P                     Welcome to Online Train Ticket Booking                     £¤  %110s%n 2Indian Railway Ticket Reservation........>Select 1 2Book Tatkal Train Tickets Online ........>Select 2 Õ Ê Ö Ê %90s%n .Invalid User Input 
+please provide valid Input Select Your Starting LocationW                                                                          1)Hyderbad 
+                                                                          2)Bangalore 
+                                                                          3)Chennai 
+                                                                          4)Tirupathi Select Your Destination here  %120s%nŸ                                                                          1)Ooty 
+                                                                          2)Delhi 
+                                                                          3)Coorg 
+                                                                          4)Vizag 
+                                                                          5)Pakistan × Ê Ü Ê  [1;91m								Select Movie Name=                                                                     1)Bro 
+                                                                     2)RRR 
+                                                                     3)Samajavaragamana 
+                                                                     4)Baby   %102s%n Enter No of Tickets:  ¶                                                                 1)Balcony Seat 300/- 
+                                                                Any key for Family Circle 250/- Select One:  ¼ ª /							  Welcome to Online Movie Ticket Booking 2[1;91m								Select Which Show You Have to WatchE                                                                     1)Morning Show 
+                                                                     2)Matinee 
+                                                                     3)1st Show 
+                                                                     4)2nd Show Ø Ê $Welcome to Online Bus Ticket Booking 								Test Your Luck here GEnter Number From 1 to 5 If Number Matches You will get Discount of 20% 								Enter Your Number:  ECongratulations.........! 20% Discount applied on Your Ticket Booking 7Sorry You Didn't get any Discount Better luck next time Û Ê  %108s%nK                                                                       1)Hyderbad 
+                                                                       2)Markapur 
+                                                                       3)Chennai 
+                                                                       4)Tirupathi                                                                         1)Bangalore 
+                                                                        2)Kadapa 
+                                                                        3)Coorg 
+                                                                        4)Hyderabad 
+                                                                        5)Tirupathi 									Select 1 .....> A/c  									Select 2 .....> Non A/c Ş Ê  %100s%n 0								Please Enter Number of Tickets To Book:  Â Ã È ª 
+passenger  	 details
+ 								Enter Passenger  Name       :  Name  
+  Age        :  Age   Gender(M/F):  m Œ¥¦ f M F  Gender  0								Invalid Input...Provide Valid One(M/F):  *								Select 1.....> for Seater (1000/-) +								Select 2.....> for Sleeper (1500/-) [0m [1m « ª [5m [31m [32m [33m [34m [35m [36m [37m [47m [46m µ ª [30m ¶ ª [43m · ª [42m » ª [44m ½ ª [45m ¾ ª ¿ ª [7m À ª Á ª java/util/Scanner§¨ É©   game  [1;91m java/lang/String java/lang/System out Ljava/io/PrintStream; java/io/PrintStream  println append -(Ljava/lang/String;)Ljava/lang/StringBuilder; toString ()Ljava/lang/String; (Ljava/lang/String;)V w (I)Ljava/lang/StringBuilder; print  nextInt ()I java/lang/Thread sleep (J)V nextLine java/lang/Integer parseInt (Ljava/lang/String;)I printf <(Ljava/lang/String;[Ljava/lang/Object;)Ljava/io/PrintStream; equals (Ljava/lang/Object;)Z in Ljava/io/InputStream; (Ljava/io/InputStream;)V    ¨     © ª    « ª    ¬ ª    ­ ª    ® ª    ¯ ª    ° ª    ± ª    ² ª    ³ ª    ´ ª    µ ª    ¶ ª    · ª    ¸ ª  ¹    º  » ª    ¼ ª    ½ ª    ¾ ª    ¿ ª    À ª    Á ª    Â Ã    Ä Å    Æ Ã    Ç Ã    È ª      É Ê  Ë        *· ±    Ì       í 	 Í Î  Ë   x     H» Y· L² ¶ ² » Y·  ² ¶ 	² 
+¶ 	² 
+¶ 	¶ 	² 
+¶ 	¶ ¶ ² ¶ ¸ ¸ ±    Ì          ; A D G  Ï Ê  Ë  Õ    ³² š -² » Y·  ² ¶ 	² 
+¶ 	¶ 	² 
+¶ 	¶ ¶ §…² ™² ™² ¶ ² » Y·  ² ¶ 	¶ 	¶ ¶ ² » Y·  ¶ 	² ¶ ¶ 	¶ ¶ ² hdl;² d<² hdl=² » Y·  ¶ 	² d¶ ¶ 	¶ ¶ ² » Y·  ¶ 	² d¶ ¶ 	¶ ¶ ² » Y·  ¶ 	¶  ¶ 	¶ ¶ ² » Y·  ² ¶ 	¶ 	¶ ¶ ² » Y·  ² !¶ 	"¶ 	² `² dd¶ #¶ 	¶ ¶ ² ¶ §­² ™ ğ² ¶ ² » Y·  ² ¶ 	$¶ 	¶ ¶ ² » Y·  %¶ 	² ¶ ¶ 	¶ ¶ ² hdl;² d<² hdl=² » Y·  &¶ 	² d¶ ¶ 	¶ ¶ ² » Y·  '¶ 	¶  ¶ 	¶ ¶ ² » Y·  ² ¶ 	$¶ 	¶ ¶ ² » Y·  ² !¶ 	(¶ 	² `² dd¶ #¶ 	¶ ¶ ² ¶ § º² ¶ ² » Y·  ² ¶ 	$¶ 	¶ ¶ ² » Y·  %¶ 	² ¶ ¶ 	¶ ¶ ² hdl;² » Y·  )¶ 	¶ *¶ 	¶ ¶ ² +¶ ² » Y·  ² ¶ 	$¶ 	¶ ¶ ² » Y·  ² !¶ 	,¶ 	² ``¶ #¶ 	¶ ¶ ² ¶ ² -¶ ² ¶ ² .¶ ² ¶ ² /¶ 0² 1¶ 2;² ¶ ² » Y·  ² 3¶ 	4¶ 	¶ ¶ 0² 1¶ 2< 5¸ 7§ M² ¶ ² ¶ ² » Y·  ² 9¶ 	:¶ 	¶ ¶ ² ¶ ² ¶ ² » Y·  ² ¶ 	² 
+¶ 	;¶ 	² 
+¶ 	¶ ¶ ± NTW 8  Ì   æ 9    0 <  B! ]" }# ‡$ % —' ¹( Û) ù,-B.H/K0Q2W3r4’5œ6¢7¬9Î:ì= >5?;@>CDD_EF‰G§H¯IÊJõLûMN	OPQR&S,TGUNWT[WYX\^]d^_…`‹b²d Ğ     0ûû òû ¶ÿ a    Ñ ù Y  Ò Ê  Ë  
+     £² ¶ ² ¶ ² » Y·  ² 3¶ 	<¶ 	¶ ¶ ² =¶ ² » Y·  ² !¶ 	>¶ 	¶ ¶ ² » Y·  ² 9¶ 	?¶ 	² 
+¶ 	¶ ¶ ² ¶ ² 1¶ @¸ A;  ¸ B¸ C§   ¸ D¸ C§   	¸ E¸ C±    Ì   J   g h i 'j /k Jl km qn {o €q ƒr ‰t v ‘w —y œ{ Ÿ| ¢~ Ğ    ü ‰
+  Ó Ê  Ë   ›     H² ¶ ² » Y·  ² !¶ 	F¶ 	² 
+¶ 	¶ ¶ 0;™ ² 1¶ @¸ A<  	¸ § ;§ÿå±    Ì   . 
+   ‚ 'ƒ )„ -† 7‡ <‰ ?Š B D G‘ Ğ   
+ ü )ü ú   Ô Ê  Ë  @      â² G½ HY» Y·  ² 
+¶ 	² I¶ 	J¶ 	² 
+¶ 	¶ S¶ KW² ¶ ² L½ HY» Y·  ² 9¶ 	M¶ 	¶ S¶ KW² ¶ ² L½ HY» Y·  N¶ 	² 
+¶ 	¶ S¶ KW² ¶ ² 1¶ @¸ A;  	¸ O§ B  	¸ P§ 7² ¶ ² Q½ HY» Y·  ² ¶ 	R¶ 	² 
+¶ 	¶ S¶ KW¸ B±    Ì   >   ” 1• 7– \— b˜ ‡™ š —› œ ¢Ÿ §¡ ­¥ ³¦ Ş§ á© Ğ    ü ¢
+3  Õ Ê  Ë       Œ² ¶ ² L½ HY» Y·  ² 
+¶ 	² 9¶ 	S¶ 	² 
+¶ 	¶ S¶ KW² ¶ ² Q½ HY» Y·  ² ¶ 	T¶ 	² 
+¶ 	¶ S¶ KW² ¶ ² 1¶ @¸ A;Ÿ Ÿ 
+Ÿ    Î² ¶ ² L½ HY» Y·  ² 
+¶ 	² 9¶ 	U¶ 	² 
+¶ 	¶ S¶ KW² ¶ ² V½ HY» Y·  ² ¶ 	W¶ 	² 
+¶ 	¶ S¶ KW² ¶ ² 1¶ @¸ A<Ÿ Ÿ Ÿ 
+ Ÿ   	¸ X§ k² ¶ ² Q½ HY» Y·  ² ¶ 	R¶ 	² 
+¶ 	¶ S¶ KW§ÿ¦² ¶ ² Q½ HY» Y·  ² ¶ 	R¶ 	² 
+¶ 	¶ S¶ KW¸ O±    Ì   ^   ¬ ­ 7® =¯ h° n± x² Œ´ ’µ Ã¶ É· ô¸ ú»¼¾ ¿#Ã)ÄTÆWÊ]ËˆÌ‹Î Ğ    ü Œû mü "ú 33  Ö Ê  Ë           ¸ O±    Ì   
+   Ñ Ò  × Ê  Ë           ¸ Y±    Ì   
+   Ö ×  Ø Ê  Ë  ›     +² ¶ ² Z¶ ² ¶ ² Q½ HY» Y·  ² I¶ 	[¶ 	² 
+¶ 	¶ S¶ KW² 1¶ @¸ A;Ÿ Ÿ 
+Ÿ    Ğ² ¶ ² \½ HY» Y·  ² 
+¶ 	² I¶ 	]¶ 	² 
+¶ 	¶ S¶ KW² 1¶ @¸ A<² ¶ ² Q½ HY» Y·  ² !¶ 	^¶ 	² 
+¶ 	¶ S¶ KW² ¶ ² Q½ HY» Y·  ² 9¶ 	_¶ 	² 
+¶ 	¶ S¶ KW² 1¶ @¸ A=  ² ,h`³ § ²  úh`³ ±    Ì   J   Û Ü İ Ş ?ß Ià ]â cã ”ä å ¤æ Ïç Õè é
+êëí*ğ Ğ    ü ]ı Àù 
+  Ù Ê  Ë   ê      ¡² ¶ ² » Y·  ² `¶ 	² I¶ 	a¶ 	² 
+¶ 	¶ ¶ ² ¶ ² » Y·  b¶ 	² 
+¶ 	¶ ¶ ² ¶ ² Q½ HY» Y·  ² ¶ 	c¶ 	² 
+¶ 	¶ S¶ KW² 1¶ @¸ A;Ÿ Ÿ 
+Ÿ    ¸ d±    Ì   * 
+  ó ô -õ 3ö N÷ Tø ù ‰ú ü  ş Ğ     ü   Ú Ê  Ë  •     +² ¶ ² L½ HY» Y·  ² 
+¶ 	² ¶ 	e¶ 	² 
+¶ 	¶ S¶ KW² ¶ ² » Y·  ² !¶ 	² 
+¶ 	f¶ 	² 
+¶ 	¶ ¶ ² ¶ ² V½ HY» Y·  ² 9¶ 	g¶ 	² 
+¶ 	¶ S¶ KW² ¶ ² h¶ 0;² 1¶ @¸ A<  E² `³ ² ¶ ² V½ HY» Y·  ² ¶ 	² 
+¶ 	i¶ 	² 
+¶ 	¶ S¶ KW§ 4² ¶ ² Q½ HY» Y·  ² ¶ 	j¶ 	² 
+¶ 	¶ S¶ KW¸ k±    Ì   J   	 	 7	 =	 d	 j	 •	  ›	 £		 ¥	
+ ¯	
+ ´	
+ ¼	 Â	 ö	 ü	'	*	 Ğ    ı ö0  Û Ê  Ë  &     ² ¶ ² l½ HY» Y·  ² 
+¶ 	² ¶ 	S¶ 	² 
+¶ 	¶ S¶ KW² ¶ ² Q½ HY» Y·  ² I¶ 	m¶ 	² 
+¶ 	¶ S¶ KW² 1¶ @¸ A;Ÿ Ÿ 
+Ÿ    å² ¶ ² l½ HY» Y·  ² 
+¶ 	² 9¶ 	U¶ 	² 
+¶ 	¶ S¶ KW² ¶ ² Q½ HY» Y·  ² !¶ 	n¶ 	² 
+¶ 	¶ S¶ KW² 1¶ @¸ A<Ÿ Ÿ Ÿ 
+ Ÿ   W² ¶ ² » Y·  ² 9¶ 	o¶ 	¶ ¶ ² » Y·  p¶ 	² 
+¶ 	¶ ¶ ² 1¶ @¸ A=  	¸ Y§ ¸ q§ 7² ¶ ² r½ HY» Y·  ² ¶ 	R¶ 	² 
+¶ 	¶ S¶ KW¸ k±    Ì   ^   	 	 7	 =	 h	 r	 †	! Œ	" ½	# Ã	$ î	% ø	&	(	)M	*W	+\	-b	1e	4h	7n	8™	9œ	; Ğ    ü †ü Šü Pù 3  Ü Ê  Ë  „     ² ¶ ² » Y·  ² 3¶ 	s¶ 	² 
+¶ 	¶ ¶ 0² 1¶ @¸ A;² t<£h» Y·  ² u¶ 	v¶ 	¶ w¶ 	¶ ³ u² ¶ ² » Y·  ² I¶ 	x¶ 	¶ y¶ 	¶ ¶ 0² 1¶ @M» Y·  ² u¶ 	z¶ 	,¶ 	{¶ 	¶ ³ u² ¶ ² » Y·  x¶ 	¶ |¶ 	¶ ¶ 0² 1¶ @¸ A>» Y·  ² u¶ 	}¶ 	¶ {¶ 	¶ ³ u² ¶ ² » Y·  x¶ 	¶ ~¶ 	¶ ¶ 0² 1¶ @:¶ €š !¶ €š ‚¶ €š 
+ƒ¶ €™ (» Y·  ² u¶ 	„¶ 	¶ 	{¶ 	¶ ³ u§ '² ¶ ² » Y·  ² ¶ 	…¶ 	¶ ¶ 0§ÿŠ„§ş™² ¶ ² » Y·  ² 3¶ 	†¶ 	¶ ¶ ² » Y·  ‡¶ 	² 
+¶ 	¶ ¶ ² 1¶ @¸ A<  ²   h=²  `hd³ § Œ  ² š ² è`h³ § r  ²   h=²  `hd³ § Q  ² š ² Ü`h³ § 7² ¶ ² r½ HY» Y·  ² ¶ 	R¶ 	² 
+¶ 	¶ S¶ KW§ÿO±    Ì   ¶ -  	> 	? '	@ 1	A :	C [	D a	E …	F Œ	G ­	H ³	I Ñ	J Û	K ü	L	M 	P(	QP	Sr	Tu	X{	Y–	[™	AŸ	]¥	^À	_Û	bå	cñ	eõ	f	g	i	k	l 	n,	p0	q>	rA	tL	vX	w[	{a	|Œ	~	 Ğ   & ı 5ı ê  İü /  İ$ø #ú ;ü * ú 3  Ş Ê  Ë           ¸ Y±    Ì   
+   	‚ 	ƒ  ß Ê  Ë        ˆˆ³ 
+‰³ Š‹³ 
+Œ³ ³ 9³ 3³ ³ I‘³ !’³ “³ 
+”³ •–³ —˜³ ™š³ ›˜³ `œ³ ³ Ÿ”³  ¡³ ¢‰³ £³ t» ¤Y² ¥· ¦³ 1³ ³ §³ u±    Ì   j    ï  ğ 
+ ñ  ò  ó  ô  õ # ö ( ÷ - ø 2 ù 7 ú < ü A ı F  K P U Z _ d i m	 z
+ ~
+ ‚Ó  à    á
